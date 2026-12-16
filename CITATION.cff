@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Did the Railway Invent the Seaside? Census Growth of British Resorts Before and After the Line Arrived, 1801 to 1911"
+type: dataset
+authors:
+  - family-names: Hotham
+    given-names: Tristan
+    orcid: "https://orcid.org/0000-0003-4931-9349"
+    affiliation: "Independent researcher"
+doi: "10.5281/zenodo.23727127"
+url: "https://maps.tristanhotham.com/seaside-railways/"
+repository-code: "https://github.com/Tristan-Hotham/seaside-railways"
+license: CC-BY-SA-4.0
+keywords:
+  - "seaside resorts"
+  - "railways"
+  - "event study"
+  - "urban growth"
+  - "census"
+  - "nineteenth century"
+  - "Great Britain"
+  - "historical GIS"
+  - "Victorian tourism"
+  - "population history"
